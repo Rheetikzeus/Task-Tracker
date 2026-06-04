@@ -1,0 +1,19 @@
+h1{
+    text-align: center;
+}
+#task-container{
+    margin: 5%;
+    margin-top: 0;
+}
+
+.add-task-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+td{
+    max-width: 200px;
+    overflow-x: auto;
+}
